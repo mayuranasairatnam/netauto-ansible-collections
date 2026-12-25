@@ -1,0 +1,14 @@
+---
+collections:
+  - name: https://github.com/mayuranasairatnam/forticloud-ansible-collection.git
+    type: git
+    version: "v1.0.0"
+  - name: https://github.com/mayuranasairatnam/fortigate-ansible-collection.git
+    type: git
+    version: "v1.0.0"
+  - name: https://github.com/mayuranasairatnam/fortiportal-ansible-collection.git
+    type: git
+    version: "v1.0.0"
+  - name: https://github.com/mayuranasairatnam/fortiztp-ansible-collection.git
+    type: git
+    version: "v1.0.0"
