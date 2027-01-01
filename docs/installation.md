@@ -4,7 +4,7 @@
 
 ## Requirements
 
-Use Git and an isolated Python environment with Ansible Core compatible with all four collections. Check the [runtime requirements](compatibility.md) before installing. Git must be able to read each source repository. Use a credential helper for private access.
+Use Git and an isolated Python environment. All five pinned releases were installed together with Python 3.13 and Ansible Core 2.21. Check the [runtime requirements](compatibility.md) before installing. Git must be able to read each source repository. Use a credential helper for private access.
 
 ## Install the collections
 
